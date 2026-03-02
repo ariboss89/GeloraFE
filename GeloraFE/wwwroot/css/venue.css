@@ -1,0 +1,26 @@
+﻿.box-sch {
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    background-color:lightgray;
+    align-items: center;
+    width: 46%;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    user-select:none;
+}
+
+    .box-sch:hover{
+        background-color:gray;
+        color:white
+    }
+
+    .box-sch.selected {
+        outline: 3px solid #2e7d32; /* Green border */
+        background-color: #e8f5e9;
+    }
+
+.active-selection{
+    background-color:aquamarine;
+}

@@ -1,0 +1,41 @@
+﻿<Properties StartupConfiguration="{FFCF0347-8214-405B-8E2E-A19EF8259CDC}|Default">
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.GeloraFE PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="GeloraFE/Controllers/VenuesController.cs">
+    <Files>
+      <File FileName="GeloraFE/appsettings.json" />
+      <File FileName="GeloraFE/Program.cs" />
+      <File FileName="GeloraFE/Controllers/VenuesController.cs" Line="26" Column="1" />
+      <File FileName="GeloraFE/Views/Venues/Index.cshtml" Line="20" Column="28" />
+      <File FileName="GeloraFE/Views/Shared/_Layout.cshtml" Line="27" Column="93" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="GeloraFE" expanded="True">
+            <Node name="GeloraFE" expanded="True">
+              <Node name="Controllers" expanded="True">
+                <Node name="VenuesController.cs" selected="True" />
+              </Node>
+              <Node name="Models" expanded="True" />
+              <Node name="Services" expanded="True" />
+              <Node name="Views" expanded="True">
+                <Node name="Shared" expanded="True" />
+                <Node name="Venues" expanded="True" />
+              </Node>
+              <Node name="wwwroot" expanded="True">
+                <Node name="css" expanded="True" />
+                <Node name="js" expanded="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+</Properties>

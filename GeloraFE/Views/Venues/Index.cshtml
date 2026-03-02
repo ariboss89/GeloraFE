@@ -1,0 +1,61 @@
+﻿@model List<VenueResponse>
+
+<section>
+    @foreach (var item in Model)
+        {
+    <p style="font-weight:bold">Lapangan</p>
+    <div class="col-lg-3 col-md-6 col-12" style="display:flex; flex-direction:column; align-content:center; align-items:center; justify-content:center; background-color:whitesmoke;border:double; border-radius:10px">
+        <div class="col p-2" style="text-align:center;">
+            <img style="border-radius: 10px" class="col-12" src="@Model[0].Image" />
+        </div>
+        <p style="text-align:center; font-weight:bold">@Model[0].FieldName</p>
+        <p>@item.CategoryName</p>
+        <div style="display:flex; flex-direction:row">
+            <p>@item.StartPrice.ToString("C2", CultureInfo.GetCultureInfo("id-ID"))</p>
+            <p>~</p>
+            <p>@item.EndPrice.ToString("C2", CultureInfo.GetCultureInfo("id-ID"))</p>
+        </div>
+        <div style="display:flex;justify-content:space-around;align-items:center; flex-direction:row; align-items:center; gap:1px">
+            <div class="col btn p-2 bg-primary" style="font-size:10px; color:white; width:46%">Weekly</div>
+            <div class="col btn p-2 bg-primary" style="font-size:10px; color: white; width: 70%">Membership</div>
+        </div>
+        <div class="col-12" style="display:flex; flex-wrap:wrap; justify-content:space-between; padding:10px">
+            @if (item.ListScheduleVenues.Count == 0)
+                {
+                    <div class="col">
+                        <p style="font-weight:bold; color:gray; text-align:center">Jadwal Tidak Tersedia</p>
+                    </div>
+                }
+                else
+                {
+            @foreach (var itm in item.ListScheduleVenues)
+                {
+                <div id="@itm.StartTime" class="box-sch col-lg-6 col-12 p-2">
+                    <div style="font-weight:bold; display:flex; align-items:center">
+                        <p style="font-size:10px">@itm.StartTime</p>
+                        <p> - </p>
+                        <p style="font-size:10px">@itm.EndTime</p>
+                    </div>
+                    <p style="font-size:10px">@itm.Price.ToString("C2", CultureInfo.GetCultureInfo("id-ID"))</p>
+                    @if (itm.Status == "Available")
+                        {
+                        <p style="font-weight: bold; font-size: 12px; color: seagreen">@itm.Status</p>
+                        }
+                        else
+                        { <p style="font-weight:bold; font-size:12px;color:red">@itm.Status</p>
+                        }
+
+                </div>
+                }
+                }
+        </div>
+    </div>
+        }
+
+</section>
+
+@*@section Scripts{
+
+    <script src="~/js/venue.js"></script>
+}*@
+
